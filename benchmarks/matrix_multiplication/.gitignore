@@ -1,0 +1,23 @@
+# Python Artifacts
+__pycache__/
+*.py[cod]
+*.so
+.venv
+env/
+venv/
+
+# Julia Artifacts
+*.cov
+*.mem
+
+# OS Junk
+.DS_Store
+Thumbs.db
+
+# IDE Settings (Optional but recommended)
+.vscode/
+.idea/
+
+# Project Specific
+# 如果不想上传 CSV 数据，取消下面这行的注释
+# data/
